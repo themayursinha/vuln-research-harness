@@ -27,8 +27,8 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.30.0",
     "diff": "^8.0.3",
-    "glob": "^13.0.6",
-    "minimatch": "^10.0.1",
+    "glob": "^15.0.3",
+    "minimatch": "^11.0.12",
     "zod": "^4.0.0"
   },
   "devDependencies": {
